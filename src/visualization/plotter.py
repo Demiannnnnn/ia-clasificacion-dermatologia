@@ -1,6 +1,5 @@
 import matplotlib.pyplot as plt
 import seaborn as sns
-import numpy as np
 
 def plot_confusion_matrix(cm, class_names, output_path):
     """

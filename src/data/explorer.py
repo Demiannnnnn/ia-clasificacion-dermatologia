@@ -1,7 +1,6 @@
-import pandas as pd
+import os
 import matplotlib.pyplot as plt
 import seaborn as sns
-import os
 
 from src.data.loader import load_data
 from src.evaluation.cleaner import clean_data
