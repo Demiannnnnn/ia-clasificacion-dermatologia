@@ -1,5 +1,4 @@
 import pandas as pd
-from numpy import nan
 
 def load_data(file_path):
     """
